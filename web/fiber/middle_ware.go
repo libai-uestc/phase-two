@@ -46,7 +46,7 @@ func M6(ctx fiber.Ctx) error {
 	return ctx.Next()
 }
 
-func main() {
+func main3() {
 	app := fiber.New()
 	app.Use(logger.New())
 	app.Use(M6)
